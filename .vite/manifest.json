@@ -1,15 +1,20 @@
 {
-  "_Icon-BOYp-35j.js": {
-    "file": "_next/static/chunks/Icon-BOYp-35j.js",
+  "_Icon-Bo9jbUr1.js": {
+    "file": "_next/static/chunks/Icon-Bo9jbUr1.js",
     "name": "Icon",
     "imports": [
       "_rolldown-runtime-C60lm6uB.js",
       "_framework-D_rUT4EX.js"
     ]
   },
-  "_agn-interaction-BzDt03wy.js": {
-    "file": "_next/static/chunks/agn-interaction-BzDt03wy.js",
-    "name": "agn-interaction"
+  "_academic-record-CaYNWViu.js": {
+    "file": "_next/static/chunks/academic-record-CaYNWViu.js",
+    "name": "academic-record",
+    "imports": [
+      "_rolldown-runtime-C60lm6uB.js",
+      "_Icon-Bo9jbUr1.js",
+      "_framework-D_rUT4EX.js"
+    ]
   },
   "_framework-D_rUT4EX.js": {
     "file": "_next/static/chunks/framework-D_rUT4EX.js",
@@ -23,32 +28,53 @@
     "name": "rolldown-runtime"
   },
   "app/agn-scene.ts": {
-    "file": "_next/static/chunks/agn-scene-DtUGaG81.js",
+    "file": "_next/static/chunks/agn-scene-ClSqqzD7.js",
     "name": "agn-scene",
     "src": "app/agn-scene.ts",
     "isDynamicEntry": true,
     "imports": [
-      "_agn-interaction-BzDt03wy.js"
+      "app/research-pathway.tsx"
+    ]
+  },
+  "app/publication-browser.tsx": {
+    "file": "_next/static/chunks/publication-browser-OWWN-rr_.js",
+    "name": "publication-browser",
+    "src": "app/publication-browser.tsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "_rolldown-runtime-C60lm6uB.js",
+      "_academic-record-CaYNWViu.js",
+      "_framework-D_rUT4EX.js"
     ]
   },
   "app/research-explorer.tsx": {
-    "file": "_next/static/chunks/research-explorer-CR5dPuRd.js",
+    "file": "_next/static/chunks/research-explorer-DGzivvzy.js",
     "name": "research-explorer",
     "src": "app/research-explorer.tsx",
     "isDynamicEntry": true,
     "imports": [
       "_rolldown-runtime-C60lm6uB.js",
       "virtual:vinext-app-browser-entry",
-      "_agn-interaction-BzDt03wy.js",
-      "_Icon-BOYp-35j.js",
+      "app/research-pathway.tsx",
+      "_academic-record-CaYNWViu.js",
       "_framework-D_rUT4EX.js"
     ],
     "dynamicImports": [
       "app/agn-scene.ts"
     ]
   },
+  "app/research-pathway.tsx": {
+    "file": "_next/static/chunks/research-pathway-4R-HiwUt.js",
+    "name": "research-pathway",
+    "src": "app/research-pathway.tsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "_academic-record-CaYNWViu.js",
+      "_framework-D_rUT4EX.js"
+    ]
+  },
   "node_modules/.pnpm/vinext@1.0.0-beta.5_@vitejs+plugin-react@6.0.2_vite@8.0.13_@types+node@22.19.19_esbuild_b79f96eac0df69dff29a3f5c3c8024f5/node_modules/vinext/dist/shims/internal/app-route-prefetch-policy.js": {
-    "file": "_next/static/chunks/app-route-prefetch-policy-C1oyrcwP.js",
+    "file": "_next/static/chunks/app-route-prefetch-policy-z9mrGjLL.js",
     "name": "app-route-prefetch-policy",
     "src": "node_modules/.pnpm/vinext@1.0.0-beta.5_@vitejs+plugin-react@6.0.2_vite@8.0.13_@types+node@22.19.19_esbuild_b79f96eac0df69dff29a3f5c3c8024f5/node_modules/vinext/dist/shims/internal/app-route-prefetch-policy.js",
     "isDynamicEntry": true,
@@ -57,7 +83,7 @@
     ]
   },
   "node_modules/.pnpm/vinext@1.0.0-beta.5_@vitejs+plugin-react@6.0.2_vite@8.0.13_@types+node@22.19.19_esbuild_b79f96eac0df69dff29a3f5c3c8024f5/node_modules/vinext/dist/shims/layout-segment-context.js": {
-    "file": "_next/static/chunks/layout-segment-context-CSWlkUFt.js",
+    "file": "_next/static/chunks/layout-segment-context-CBjzXD7u.js",
     "name": "layout-segment-context",
     "src": "node_modules/.pnpm/vinext@1.0.0-beta.5_@vitejs+plugin-react@6.0.2_vite@8.0.13_@types+node@22.19.19_esbuild_b79f96eac0df69dff29a3f5c3c8024f5/node_modules/vinext/dist/shims/layout-segment-context.js",
     "isDynamicEntry": true,
@@ -68,7 +94,7 @@
     ]
   },
   "node_modules/.pnpm/vinext@1.0.0-beta.5_@vitejs+plugin-react@6.0.2_vite@8.0.13_@types+node@22.19.19_esbuild_b79f96eac0df69dff29a3f5c3c8024f5/node_modules/vinext/dist/shims/streamed-icons.js": {
-    "file": "_next/static/chunks/streamed-icons-B7zI55ff.js",
+    "file": "_next/static/chunks/streamed-icons-D-TahkkG.js",
     "name": "streamed-icons",
     "src": "node_modules/.pnpm/vinext@1.0.0-beta.5_@vitejs+plugin-react@6.0.2_vite@8.0.13_@types+node@22.19.19_esbuild_b79f96eac0df69dff29a3f5c3c8024f5/node_modules/vinext/dist/shims/streamed-icons.js",
     "isDynamicEntry": true,
@@ -78,7 +104,7 @@
     ]
   },
   "virtual:vinext-app-browser-entry": {
-    "file": "_next/static/chunks/index-DC8hQaNR.js",
+    "file": "_next/static/chunks/index-B6NG1ep-.js",
     "name": "index",
     "src": "virtual:vinext-app-browser-entry",
     "isEntry": true,
@@ -89,9 +115,11 @@
     "dynamicImports": [
       "node_modules/.pnpm/vinext@1.0.0-beta.5_@vitejs+plugin-react@6.0.2_vite@8.0.13_@types+node@22.19.19_esbuild_b79f96eac0df69dff29a3f5c3c8024f5/node_modules/vinext/dist/shims/internal/app-route-prefetch-policy.js",
       "app/research-explorer.tsx",
-      "_Icon-BOYp-35j.js",
+      "_Icon-Bo9jbUr1.js",
       "virtual:vinext-app-browser-entry",
+      "app/publication-browser.tsx",
       "node_modules/.pnpm/vinext@1.0.0-beta.5_@vitejs+plugin-react@6.0.2_vite@8.0.13_@types+node@22.19.19_esbuild_b79f96eac0df69dff29a3f5c3c8024f5/node_modules/vinext/dist/shims/layout-segment-context.js",
+      "app/research-pathway.tsx",
       "node_modules/.pnpm/vinext@1.0.0-beta.5_@vitejs+plugin-react@6.0.2_vite@8.0.13_@types+node@22.19.19_esbuild_b79f96eac0df69dff29a3f5c3c8024f5/node_modules/vinext/dist/shims/streamed-icons.js"
     ]
   }
